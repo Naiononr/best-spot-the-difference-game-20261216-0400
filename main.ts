@@ -1,4 +1,5 @@
 // Twin Postcards — a spot-the-difference game (make.fun entry, Node 22).
+// Three illustrated postcard pairs, seven differences each, drawn in code.
 // Hands in game/ (static files, offline, no network) and screenshots/,
 // and writes /output/dossier.json with the vendored make.fun library.
 // Local run: mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
